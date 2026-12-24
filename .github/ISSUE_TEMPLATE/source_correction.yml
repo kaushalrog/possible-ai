@@ -1,17 +1,27 @@
 name: Source correction
 description: Report an outdated, broken, or misattributed catalogue source.
 title: "research: correct source "
-labels: [research, needs-triage]
+labels:
+  - research
+  - needs-triage
 body:
   - type: input
     id: card
-    attributes: { label: Possibility card, placeholder: "e.g. tv-voice" }
-    validations: { required: true }
+    attributes:
+      label: Possibility card
+      placeholder: "e.g. tv-voice"
+    validations:
+      required: true
   - type: textarea
     id: issue
-    attributes: { label: What needs correction?, description: Include the current source and replacement evidence. }
-    validations: { required: true }
+    attributes:
+      label: What needs correction?
+      description: Include the current source and replacement evidence.
+    validations:
+      required: true
   - type: textarea
     id: acceptance
-    attributes: { label: Acceptance criteria }
-    validations: { required: true }
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true

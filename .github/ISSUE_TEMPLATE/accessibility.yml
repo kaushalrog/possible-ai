@@ -1,0 +1,25 @@
+name: Accessibility issue
+description: Report an accessibility barrier or suggest an inclusive improvement.
+title: "a11y: "
+labels:
+  - bug
+  - design-needed
+  - needs-triage
+body:
+  - type: textarea
+    id: barrier
+    attributes:
+      label: Accessibility barrier
+      description: Describe the affected task and user impact.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Assistive technology and browser
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true

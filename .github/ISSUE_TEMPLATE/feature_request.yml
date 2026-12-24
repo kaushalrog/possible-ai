@@ -1,20 +1,32 @@
 name: Feature proposal
 description: Propose a focused, user-facing improvement.
 title: "feat: "
-labels: [feature, needs-triage]
+labels:
+  - feature
+  - needs-triage
 body:
   - type: textarea
     id: problem
-    attributes: { label: Problem statement, description: Who needs this and why? }
-    validations: { required: true }
+    attributes:
+      label: Problem statement
+      description: Who needs this and why?
+    validations:
+      required: true
   - type: textarea
     id: proposal
-    attributes: { label: Proposed behaviour, description: Describe the smallest useful version. }
-    validations: { required: true }
+    attributes:
+      label: Proposed behaviour
+      description: Describe the smallest useful version.
+    validations:
+      required: true
   - type: textarea
     id: acceptance
-    attributes: { label: Acceptance criteria, description: How will we know it is complete? }
-    validations: { required: true }
+    attributes:
+      label: Acceptance criteria
+      description: How will we know it is complete?
+    validations:
+      required: true
   - type: textarea
     id: dependencies
-    attributes: { label: Dependencies and security considerations }
+    attributes:
+      label: Dependencies and security considerations

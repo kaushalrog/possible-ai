@@ -1,21 +1,33 @@
 name: New possibility submission
 description: Suggest a source-backed possibility card.
 title: "catalogue: "
-labels: [research, needs-triage]
+labels:
+  - research
+  - needs-triage
 body:
   - type: textarea
     id: outcome
-    attributes: { label: User outcome, description: What should someone be able to do? }
-    validations: { required: true }
+    attributes:
+      label: User outcome
+      description: What should someone be able to do?
+    validations:
+      required: true
   - type: textarea
     id: evidence
-    attributes: { label: Sources and evidence, description: Include official documentation or an existing implementation. }
-    validations: { required: true }
+    attributes:
+      label: Sources and evidence
+      description: Include official documentation or an existing implementation.
+    validations:
+      required: true
   - type: textarea
     id: requirements
-    attributes: { label: Devices, versions, and requirements }
-    validations: { required: true }
+    attributes:
+      label: Devices, versions, and requirements
+    validations:
+      required: true
   - type: textarea
     id: limitations
-    attributes: { label: Limitations, safety notes, and estimated effort }
-    validations: { required: true }
+    attributes:
+      label: Limitations, safety notes, and estimated effort
+    validations:
+      required: true

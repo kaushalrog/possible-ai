@@ -6,13 +6,29 @@
 npm install            # install dependencies
 npm run dev            # local Vite server
 npm run check          # catalogue validation and production build
+npm run test:unit      # Vitest domain tests
 npm test               # fast repository tests
+npm run test:e2e       # Playwright responsive and accessibility tests
+npm run check:sources  # refresh source reachability manifest
 npm run preview        # serve the production build locally
+```
+
+The API uses the locked Python environment described by `api/dev.txt`.
+
+```bash
+uv venv -p 3.11 .venv
+uv pip sync api/dev.txt
+.venv/bin/alembic upgrade head
+.venv/bin/pytest -q
+.venv/bin/ruff check api
+.venv/bin/mypy api/app
+.venv/bin/bandit -q -r api/app
+.venv/bin/uvicorn api.app.main:app --reload
 ```
 
 ## Environment
 
-The current prototype has no required environment variables. Do not commit `.env` files or API keys. If a future integration needs configuration, add a documented `.env.example` containing placeholders only.
+The browser has no required environment variables. The API reads `POSSIBLE_DATABASE_URL` and `POSSIBLE_ALLOWED_ORIGINS`. Copy `.env.example` for local work and never commit credentials.
 
 ## Testing strategy
 

@@ -17,6 +17,8 @@ The current catalogue is represented by the `Possibility` type in `src/data.ts`.
 
 Prefer official documentation and original repositories. Cite prior art when it establishes that an idea already exists. Check links, licences, version constraints, and the date of any compatibility claim. Do not copy source text into the catalogue. Summarise it and preserve attribution.
 
+Run `npm run check:sources` to refresh `src/access.json`. A `403` response means a host refused automated access and still needs human review. It is not evidence that a source is broken.
+
 ## Quality checklist
 
 - [ ] The outcome is concrete and useful.

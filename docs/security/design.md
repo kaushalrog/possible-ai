@@ -11,12 +11,12 @@ The starter has one browser component, 26 typed records, a placeholder request r
 
 ## Threat model before implementation
 
-| Boundary | Risk | Control and verification |
-|---|---|---|
-| Browser to identity provider | Login replay, fixation, account enumeration | OIDC code with PKCE, validated issuer and nonce, one-use state, rotate session, generic errors. Delegate password protection and recovery to provider. |
-| Browser to API | Forged writes, cross-user reads, privilege drift | HttpOnly opaque session, expiry and revocation, exact Origin and custom header, server-owned identity and roles, scoped queries and two-user tests. |
-| Community to reviewer | Untrusted markup, private data, unsafe files | Text-only review, no upload or arbitrary URL fetch endpoint, no automatic publication. Never put raw payloads in logs. |
-| Public metadata to UI | Redirects, network pivoting, instruction injection | Fixed HTTPS provider, restrict destinations and timeouts, render text only. Keep inference separate. Require egress controls on shared hosts. |
-| Deployment | Resource exhaustion and leakage | Bound request sizes, rates and queries. TLS at ingress. Protect DB, backups and CI secrets. Limit PR permissions. |
+| Boundary                     | Risk                                               | Control and verification                                                                                                                               |
+| ---------------------------- | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Browser to identity provider | Login replay, fixation, account enumeration        | OIDC code with PKCE, validated issuer and nonce, one-use state, rotate session, generic errors. Delegate password protection and recovery to provider. |
+| Browser to API               | Forged writes, cross-user reads, privilege drift   | HttpOnly opaque session, expiry and revocation, exact Origin and custom header, server-owned identity and roles, scoped queries and two-user tests.    |
+| Community to reviewer        | Untrusted markup, private data, unsafe files       | Text-only review, no upload or arbitrary URL fetch endpoint, no automatic publication. Never put raw payloads in logs.                                 |
+| Public metadata to UI        | Redirects, network pivoting, instruction injection | Fixed HTTPS provider, restrict destinations and timeouts, render text only. Keep inference separate. Require egress controls on shared hosts.          |
+| Deployment                   | Resource exhaustion and leakage                    | Bound request sizes, rates and queries. TLS at ingress. Protect DB, backups and CI secrets. Limit PR permissions.                                      |
 
 Use [ASVS 5](https://asvs.owasp.org/), [web risks](https://owasp.org/Top10/2025/) and [API risks](https://owasp.org/API-Security/) as review references. This checklist is a design record, not certification.

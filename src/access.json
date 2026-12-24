@@ -1,0 +1,158 @@
+{
+  "https://www.home-assistant.io/voice_control/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.home-assistant.io/voice_control/voice_remote_local_assistant": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://deviceways.org/ai": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.home-assistant.io/integrations/ollama": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://ollama.com/download/mac": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://docs.ollama.com/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/qarmin/czkawka": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bleachbit.org/features": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://docs.bleachbit.org/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://docs.frigate.video/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://docs.frigate.video/frigate/installation/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.home-assistant.io/docs/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://developer.android.com/guide/topics/permissions/overview": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://esphome.io/components/remote_transmitter.html": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/MagicMirrorOrg/MagicMirror": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/tphakala/birdnet-go": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/microsoft/Biodiversity": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/spMohanty/PlantVillage-Dataset": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://docs.opencv.org/": {
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "https://docs.ros.org/en/humble/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/TheSpaghettiDetective/obico-server": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://docs.octoprint.org/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://docs.paperless-ngx.com/": {
+    "status": 403,
+    "checkedAt": "2026-12-24"
+  },
+  "https://ocrmypdf.readthedocs.io/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/openai/whisper": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/SYSTRAN/faster-whisper": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://apps.ankiweb.net/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://ffmpeg.org/documentation.html": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://immich.app/docs/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://immich.app/docs/features/smart-search": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/comfyanonymous/ComfyUI": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/Acly/krita-ai-diffusion": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.w3.org/WAI/tutorials/images/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://ollama.com/blog/vision-models": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/Aider-AI/aider": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://tree-sitter.github.io/tree-sitter/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/rhasspy/piper": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://github.com/facebookresearch/demucs": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  },
+  "https://esphome.io/": {
+    "status": 200,
+    "checkedAt": "2026-12-24"
+  }
+}

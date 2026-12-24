@@ -1,0 +1,37 @@
+name: Device compatibility report
+description: Report compatibility evidence for a specific device or firmware.
+title: "compatibility: "
+labels: [research, needs-triage]
+body:
+  - type: input
+    id: device
+    attributes: { label: Device model and hardware revision }
+    validations: { required: true }
+  - type: input
+    id: software
+    attributes: { label: Operating system, firmware, and app versions }
+    validations: { required: true }
+  - type: textarea
+    id: result
+    attributes: { label: Tested result, description: Explain what worked, failed, or remains unknown. }
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes: { label: Logs, sources, and reproduction steps }
+*** Add File: /Users/kaush/Downloads/7dea/possible-ai-starter/.github/ISSUE_TEMPLATE/accessibility.yml
+name: Accessibility issue
+description: Report an accessibility barrier or suggest an inclusive improvement.
+title: "a11y: "
+labels: [bug, design-needed, needs-triage]
+body:
+  - type: textarea
+    id: barrier
+    attributes: { label: Accessibility barrier, description: Describe the affected task and user impact. }
+    validations: { required: true }
+  - type: input
+    id: environment
+    attributes: { label: Assistive technology and browser }
+  - type: textarea
+    id: acceptance
+    attributes: { label: Acceptance criteria }
+    validations: { required: true }

@@ -1,0 +1,12 @@
+name: Security report
+description: Do not use this form for sensitive vulnerabilities.
+title: "security: "
+labels: [security]
+body:
+  - type: markdown
+    attributes:
+      value: Please read SECURITY.md and use the private reporting route for vulnerabilities. Do not include secrets or exploit details here.
+  - type: textarea
+    id: summary
+    attributes: { label: High-level summary, description: Share only non-sensitive context. }
+    validations: { required: true }

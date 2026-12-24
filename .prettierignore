@@ -1,0 +1,3 @@
+scripts/github-bootstrap.sh
+node_modules
+dist

@@ -14,8 +14,10 @@ POSSIBLE.AI helps people move from an interesting idea to a realistic build plan
 - Search, category filters, saved cards, and a local device profile.
 - Detail views with requirements, ordered steps, limitations, and source links.
 - Explicit feasibility labels for feasible, AI-assisted, AI-not-needed, and model-dependent paths.
-- A deterministic catalogue validator and a production build check.
-- No accounts, backend, paid API requirement, or uploaded profile data in this prototype.
+- Local ranked discovery and related-guide suggestions without a model API.
+- A transparent rules-based feasibility assessment in the UI and FastAPI service.
+- Catalogue, TypeScript, Python, migration, lint, type, and security checks.
+- No accounts, paid API requirement, or uploaded profile data in this prototype.
 
 ## Product direction
 
@@ -51,15 +53,16 @@ npm run preview
 
 ## Repository map
 
-| Path | Purpose |
-| --- | --- |
-| `src/` | React application and catalogue data |
-| `scripts/` | Repository validation scripts |
-| `tests/` | Fast Node.js checks for catalogue invariants |
-| `docs/architecture/` | System design and boundaries |
-| `docs/catalogue/` | Possibility-card schema and evidence rules |
-| `docs/guides/` | Local development and contribution walkthroughs |
-| `.github/` | CI, CodeQL, Dependabot, issue forms, and review templates |
+| Path                 | Purpose                                                   |
+| -------------------- | --------------------------------------------------------- |
+| `src/`               | React application and catalogue data                      |
+| `api/`               | FastAPI modular monolith, domain service, and migrations  |
+| `scripts/`           | Repository validation scripts                             |
+| `tests/`             | Fast Node.js checks for catalogue invariants              |
+| `docs/architecture/` | System design and boundaries                              |
+| `docs/catalogue/`    | Possibility-card schema and evidence rules                |
+| `docs/guides/`       | Local development and contribution walkthroughs           |
+| `.github/`           | CI, CodeQL, Dependabot, issue forms, and review templates |
 
 ## Catalogue and evidence standard
 
@@ -77,13 +80,13 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md
 
 ## Security and privacy
 
-The current prototype stores saved cards and the optional device profile in browser local storage. It does not upload profile data. Report vulnerabilities privately using the process in [SECURITY.md](SECURITY.md). CI uses least-privilege read permissions for normal checks and runs CodeQL on JavaScript and TypeScript.
+The current prototype stores saved cards and the optional device profile in browser local storage. It does not upload profile data. The API exposes health, readiness, and a deterministic feasibility endpoint. It does not provide account sessions or accept arbitrary external URLs. Report vulnerabilities privately using the process in [SECURITY.md](SECURITY.md). CI uses least-privilege read permissions and runs CodeQL, dependency review, Bandit, Ruff, and mypy.
 
 ## Roadmap
 
 - **v0.1.0** — Product foundation and discovery interface.
 - **v0.2.0** — 26 possibility cards and evidence-oriented guide views.
-- **v0.3.0** — Device profiles and deterministic compatibility engine.
+- **v0.3.0** — Device profiles and deterministic compatibility engine. The first local rules engine is now available.
 - **v0.4.0** — Research discovery and source records.
 - **v0.5.0** — Implementation-guide system.
 - **v0.6.0** — Authentication and personalisation.

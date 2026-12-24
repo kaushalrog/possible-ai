@@ -3,7 +3,7 @@ set -euo pipefail
 
 repo="${1:-kaushalrog/possible-ai}"
 
-gh auth status >/dev/null
+gh auth status --active >/dev/null
 
 if ! gh repo view "$repo" >/dev/null 2>&1; then
   gh repo create "$repo" --public --source=. --remote=origin --push

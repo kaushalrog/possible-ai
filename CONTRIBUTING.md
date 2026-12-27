@@ -25,7 +25,7 @@ npm test
 
 ## Catalogue contributions
 
-Use the New possibility issue form or make a focused change to the catalogue. Every card should include a clear user outcome, feasibility label, device and software requirements, ordered steps, limitations, cost or effort estimate, and links to original sources. State whether the source is official documentation, an existing project, or prior art.
+Use the New possibility issue form or make a focused change to the catalogue. Every card should include a clear user outcome, feasibility label, device and software requirements, ordered steps, limitations, cost or effort estimate, and links to original sources. State whether the source is official documentation, an existing project, or prior art. The [example card](docs/catalogue/example-card.md) shows one complete, source-backed card and how to record test evidence.
 
 Do not describe an idea as verified when only a related implementation was found. Include the model, firmware, operating system, and test date whenever compatibility is known.
 

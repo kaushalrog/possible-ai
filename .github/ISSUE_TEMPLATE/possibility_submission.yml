@@ -5,6 +5,10 @@ labels:
   - research
   - needs-triage
 body:
+  - type: markdown
+    attributes:
+      value: |
+        See the [example card](https://github.com/kaushalrog/possible-ai/blob/main/docs/catalogue/example-card.md) for a complete, source-backed submission. Say whether you tested it yourself, and on which device.
   - type: textarea
     id: outcome
     attributes:
